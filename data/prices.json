@@ -1,0 +1,112 @@
+{
+ "updatedAt": "2026-12-27T11:16:58.768Z",
+ "prices": [
+  {
+   "storeId": "korzinka",
+   "productId": "carrot",
+   "price": 6990,
+   "promoPrice": 4990,
+   "discountPercent": 28.6,
+   "validUntil": "2027-01-06",
+   "item": "Морковь красная новая, вес",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "korzinka",
+   "productId": "chicken",
+   "price": 38990,
+   "promoPrice": 29990,
+   "discountPercent": 23.1,
+   "validUntil": "2027-01-06",
+   "item": "С_Куры Филе(SE), вес",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "korzinka",
+   "productId": "eggs",
+   "price": 2199,
+   "item": "Яйца 365 kun в уп. 15шт",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "korzinka",
+   "productId": "flour",
+   "price": 13245,
+   "promoPrice": 10495,
+   "discountPercent": 20.8,
+   "validUntil": "2027-01-06",
+   "item": "Мука Turon пшеничная в/сорт 2кг",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "korzinka",
+   "productId": "milk",
+   "price": 16890,
+   "promoPrice": 12990,
+   "discountPercent": 23.1,
+   "validUntil": "2027-01-06",
+   "item": "Молоко Musaffo 3,2% 1л",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "korzinka",
+   "productId": "rice",
+   "price": 19990,
+   "promoPrice": 15990,
+   "discountPercent": 20,
+   "validUntil": "2027-01-06",
+   "item": "Рис Аланга в/с Из Корзинки 1 кг",
+   "sourceUrl": "https://korzinka.uz/ru/catalog",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "makro",
+   "productId": "buckwheat",
+   "price": 22488,
+   "promoPrice": 19938,
+   "discountPercent": 11.3,
+   "validUntil": "2026-12-30",
+   "item": "Крупа гречневая Алейка, 800 г",
+   "sourceUrl": "https://makromarket.uz/promotions",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "makro",
+   "productId": "flour",
+   "price": 10995,
+   "promoPrice": 9475,
+   "discountPercent": 13.8,
+   "validUntil": "2026-12-30",
+   "item": "Мука «Корона», первый сорт, 2 кг",
+   "sourceUrl": "https://makromarket.uz/promotions",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "makro",
+   "productId": "oats",
+   "price": 24975,
+   "promoPrice": 21125,
+   "discountPercent": 15.4,
+   "validUntil": "2026-12-30",
+   "item": "Хлопья овсяные Алейка «Геркулес», 400 г",
+   "sourceUrl": "https://makromarket.uz/promotions",
+   "seenAt": "2026-12-27"
+  },
+  {
+   "storeId": "makro",
+   "productId": "pasta",
+   "price": 34975,
+   "promoPrice": 29875,
+   "discountPercent": 14.6,
+   "validUntil": "2026-12-30",
+   "item": "Макаронные изделия Makfa «Улитки», 400 г",
+   "sourceUrl": "https://makromarket.uz/promotions",
+   "seenAt": "2026-12-27"
+  }
+ ]
+}
