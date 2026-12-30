@@ -1,0 +1,5 @@
+[
+  { "id": "makro-promo", "storeId": "makro", "type": "makro-promotions", "limit": 24, "url": "https://api.makromarket.uz/api/v2/discount-promotion-list/?p=1&limit=24&offset=0" },
+  { "id": "makro-news", "storeId": "makro", "type": "makro-news", "limit": 8, "url": "https://api.makromarket.uz/api/v2/news-list/?p=1&limit=8&offset=0" },
+  { "id": "havas", "storeId": "havas", "type": "feed", "limit": 8, "url": "https://havasfood.uz/ru/feed/" }
+]

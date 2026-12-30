@@ -1,0 +1,10 @@
+{
+  "name": "savatcha-prices",
+  "private": true,
+  "scripts": {
+    "update:news": "node scripts/update-news.js",
+    "update:prices": "node scripts/update-prices.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
