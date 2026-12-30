@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:16:58.768Z",
+ "updatedAt": "2026-12-30T19:18:42.321Z",
  "prices": [
   {
    "storeId": "korzinka",
@@ -10,7 +10,7 @@
    "validUntil": "2027-01-06",
    "item": "Морковь красная новая, вес",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "korzinka",
@@ -21,7 +21,7 @@
    "validUntil": "2027-01-06",
    "item": "С_Куры Филе(SE), вес",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "korzinka",
@@ -29,7 +29,7 @@
    "price": 2199,
    "item": "Яйца 365 kun в уп. 15шт",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "korzinka",
@@ -40,7 +40,7 @@
    "validUntil": "2027-01-06",
    "item": "Мука Turon пшеничная в/сорт 2кг",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "korzinka",
@@ -51,7 +51,7 @@
    "validUntil": "2027-01-06",
    "item": "Молоко Musaffo 3,2% 1л",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "korzinka",
@@ -62,7 +62,7 @@
    "validUntil": "2027-01-06",
    "item": "Рис Аланга в/с Из Корзинки 1 кг",
    "sourceUrl": "https://korzinka.uz/ru/catalog",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "makro",
@@ -73,7 +73,7 @@
    "validUntil": "2026-12-30",
    "item": "Крупа гречневая Алейка, 800 г",
    "sourceUrl": "https://makromarket.uz/promotions",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "makro",
@@ -84,7 +84,7 @@
    "validUntil": "2026-12-30",
    "item": "Мука «Корона», первый сорт, 2 кг",
    "sourceUrl": "https://makromarket.uz/promotions",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "makro",
@@ -95,7 +95,7 @@
    "validUntil": "2026-12-30",
    "item": "Хлопья овсяные Алейка «Геркулес», 400 г",
    "sourceUrl": "https://makromarket.uz/promotions",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   },
   {
    "storeId": "makro",
@@ -106,7 +106,7 @@
    "validUntil": "2026-12-30",
    "item": "Макаронные изделия Makfa «Улитки», 400 г",
    "sourceUrl": "https://makromarket.uz/promotions",
-   "seenAt": "2026-12-27"
+   "seenAt": "2026-12-30"
   }
  ]
 }
